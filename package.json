@@ -2,13 +2,15 @@
   "name": "com.wtfgames.hephaestus.build",
   "version": "0.0.1",
   "displayName": "Hephaestus Build",
-  "description": "Hephaestus Build is a part of the Hephaestus Core framework that helps perform builds for the different platforms.",
-  "unity": "2019.2",
+  "description": "Hephaestus Build is a part of the Hephaestus Core framework that builds iOS, Android, macOS and Windows players from the editor menu or CI, builds Addressables content first and prepares the Xcode project for App Store upload.",
+  "license": "GPL-3.0-or-later",
+  "unity": "6000.0",
   "keywords": [
     "unity",
     "mobile",
     "framework",
     "builds",
+    "addressables",
     "ci/cd"
   ],
   "author": {
@@ -16,8 +18,7 @@
     "email": "serhii.chechui@gmail.com",
     "url": "https://github.com/serhii-chechui"
   },
-  "dependencies": {
-    "com.wtfgames.hephaestus.core": ">=0.0.1"
+  "publishConfig": {
+    "registry": "https://upm.wtfgames.com.ua/"
   }
-}       
-        
+}
