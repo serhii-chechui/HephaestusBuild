@@ -1,6 +1,6 @@
 {
   "name": "com.wtfgames.hephaestus.build",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Hephaestus Build",
   "description": "Hephaestus Build is a part of the Hephaestus Core framework that builds iOS, Android, macOS and Windows players from the editor menu or CI, builds Addressables content first and prepares the Xcode project for App Store upload.",
   "license": "MPL-2.0",
